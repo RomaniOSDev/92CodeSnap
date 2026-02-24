@@ -4,11 +4,15 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
-		<key>92CodeSnap.xcscheme_^#shared#^_</key>
+		<key>Pods-92CodeSnap.xcscheme</key>
 		<dict>
+			<key>isShown</key>
+			<false/>
 			<key>orderHint</key>
 			<integer>0</integer>
 		</dict>
 	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict/>
 </dict>
 </plist>

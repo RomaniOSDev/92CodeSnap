@@ -16,11 +16,6 @@
 		749385622F4DB98E00624469 /* ProgrammingLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7493852F2F4DB98E00624469 /* ProgrammingLanguage.swift */; };
 		749385632F4DB98E00624469 /* SnippetTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385302F4DB98E00624469 /* SnippetTemplate.swift */; };
 		749385642F4DB98E00624469 /* SnippetVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385312F4DB98E00624469 /* SnippetVersion.swift */; };
-		749385652F4DB98E00624469 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385332F4DB98E00624469 /* AppRouter.swift */; };
-		749385662F4DB98E00624469 /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385342F4DB98E00624469 /* PersistenceManager.swift */; };
-		749385672F4DB98E00624469 /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385352F4DB98E00624469 /* PrivacyWebView.swift */; };
-		749385682F4DB98E00624469 /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385362F4DB98E00624469 /* SaveService.swift */; };
-		749385692F4DB98E00624469 /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385372F4DB98E00624469 /* StartMainView.swift */; };
 		7493856A2F4DB98E00624469 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749385392F4DB98E00624469 /* DataManager.swift */; };
 		7493856B2F4DB98E00624469 /* CodeStatsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7493853B2F4DB98E00624469 /* CodeStatsViewModel.swift */; };
 		7493856C2F4DB98E00624469 /* CollectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7493853C2F4DB98E00624469 /* CollectionViewModel.swift */; };
@@ -57,11 +52,6 @@
 		7493852F2F4DB98E00624469 /* ProgrammingLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgrammingLanguage.swift; sourceTree = "<group>"; };
 		749385302F4DB98E00624469 /* SnippetTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetTemplate.swift; sourceTree = "<group>"; };
 		749385312F4DB98E00624469 /* SnippetVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetVersion.swift; sourceTree = "<group>"; };
-		749385332F4DB98E00624469 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
-		749385342F4DB98E00624469 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
-		749385352F4DB98E00624469 /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
-		749385362F4DB98E00624469 /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
-		749385372F4DB98E00624469 /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		749385392F4DB98E00624469 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
 		7493853B2F4DB98E00624469 /* CodeStatsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeStatsViewModel.swift; sourceTree = "<group>"; };
 		7493853C2F4DB98E00624469 /* CollectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewModel.swift; sourceTree = "<group>"; };
@@ -142,18 +132,6 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
-		749385382F4DB98E00624469 /* Router */ = {
-			isa = PBXGroup;
-			children = (
-				749385332F4DB98E00624469 /* AppRouter.swift */,
-				749385342F4DB98E00624469 /* PersistenceManager.swift */,
-				749385352F4DB98E00624469 /* PrivacyWebView.swift */,
-				749385362F4DB98E00624469 /* SaveService.swift */,
-				749385372F4DB98E00624469 /* StartMainView.swift */,
-			);
-			path = Router;
-			sourceTree = "<group>";
-		};
 		7493853A2F4DB98E00624469 /* Services */ = {
 			isa = PBXGroup;
 			children = (
@@ -200,7 +178,6 @@
 			children = (
 				7493852C2F4DB98E00624469 /* Extensions */,
 				749385322F4DB98E00624469 /* Models */,
-				749385382F4DB98E00624469 /* Router */,
 				7493853A2F4DB98E00624469 /* Services */,
 				749385422F4DB98E00624469 /* ViewModels */,
 				7493854F2F4DB98E00624469 /* Views */,
@@ -336,11 +313,6 @@
 				749385622F4DB98E00624469 /* ProgrammingLanguage.swift in Sources */,
 				749385632F4DB98E00624469 /* SnippetTemplate.swift in Sources */,
 				749385642F4DB98E00624469 /* SnippetVersion.swift in Sources */,
-				749385652F4DB98E00624469 /* AppRouter.swift in Sources */,
-				749385662F4DB98E00624469 /* PersistenceManager.swift in Sources */,
-				749385672F4DB98E00624469 /* PrivacyWebView.swift in Sources */,
-				749385682F4DB98E00624469 /* SaveService.swift in Sources */,
-				749385692F4DB98E00624469 /* StartMainView.swift in Sources */,
 				7493856A2F4DB98E00624469 /* DataManager.swift in Sources */,
 				7493856B2F4DB98E00624469 /* CodeStatsViewModel.swift in Sources */,
 				7493856C2F4DB98E00624469 /* CollectionViewModel.swift in Sources */,
@@ -397,10 +369,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 92CodeSnap/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "StepCode Snap";
+				INFOPLIST_KEY_CFBundleDisplayName = "SnapShift Code";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -435,10 +407,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 92CodeSnap/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "StepCode Snap";
+				INFOPLIST_KEY_CFBundleDisplayName = "SnapShift Code";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
